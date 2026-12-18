@@ -17,7 +17,7 @@
 | **Course / Subject Code** | SSED (`AI316B`) — Set B |
 | **GitHub Fork** | https://github.com/KRISH2104NA/SSED-ESE-Set-B |
 | **Upstream Repository** | https://github.com/atindeRR/SSED-ESE-Set-B |
-| **Pull Request** | `PR_URL_PENDING` |
+| **Pull Request** | https://github.com/atindeRR/SSED-ESE-Set-B/pull/58 |
 
 ---
 
@@ -367,7 +367,7 @@ Observed alert transitions:
 
 - **Forked Repository:** https://github.com/KRISH2104NA/SSED-ESE-Set-B
 - **Upstream Repository:** https://github.com/atindeRR/SSED-ESE-Set-B
-- **Pull Request:** `PR_URL_PENDING`
+- **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/58
 
 ---
 
